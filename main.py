@@ -1,0 +1,5 @@
+import os
+
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write("Garlic-Chili Fried Rice. Rice: 3 cups cold day-old, broken up. Protein: 150g diced chicken thigh. Veg: 1 cup peas, diced carrot. Aromatics: 4 garlic cloves minced, 1 chili sliced, 3 spring onions, whites/greens split. Sauce: 2 tbsp light soy, 1 tsp each dark soy, oyster sauce, sugar, sesame oil, 1/2 tsp white pepper. 1) Wok on high until smoking, sear chicken in 1 tbsp oil 3 min, set aside. 2) Same wok, scramble 2 salted eggs in 1 tbsp oil 30 sec, set aside. 3) Medium-high, fry garlic, chili, onion whites in 1 tbsp oil 30 sec until fragrant. 4) Rice in, spread flat, leave 1 min to crisp, toss 2 min. 5) Sauce around the wok edge, toss 1 min. 6) Chicken, egg, peas, carrot back in, toss 1 min, top with onion greens. Variations: 150g prawns instead of chicken (1 min); vegetarian: 200g mushrooms, extra egg. Tips: cold, dry day-old rice keeps grains separate; a ripping-hot uncrowded wok fries, never steams: nothing soggy; sauce on the wok edge, not the rice: smoky wok hei, no wet grains.")
